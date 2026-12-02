@@ -47,6 +47,8 @@ The study examines the following stages:
 4. **Ensemble Meta-learning:** Feeding base-learner prediction probabilities into an optimized non-linear Multi-Layer Perceptron (MLP) to output final multi-label distributions.
 5. **Multi-label Evaluation:** Comparing model configurations and examining per-genre performance.
 
+Label-wise accuracy (Acc) is the proportion of movie–genre pairs for which the predicted binary label matches the reference label. Hamming loss (HL) is the proportion of pairs with mismatched labels.
+
 ---
 
 ## 5. Usage Instructions
