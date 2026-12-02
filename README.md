@@ -20,6 +20,8 @@ Our team compiled the study records from the Internet Movie Database (IMDb). The
 
 The first three columns are `title`, `summaries` (shorter plot description), and `synopsis` (longer plot account). The remaining 27 columns are binary genre indicators. A record can have multiple genres. Titles can repeat, and the CSV files do not include IMDb title identifiers. The version used for the study can be inspected in the [fixed dataset snapshot](https://github.com/Jun-Wang0/Multi-label-movie-genre-classification/tree/adee7b4a5c87f39e8cc7ab992336a2eee1a0bf6a/datasets).
 
+The [Zenodo archive for the study splits](https://doi.org/10.5281/zenodo.24749154) provides the training and test split index, genre label statistics, and a script for verifying local copies of the CSV files. The archive excludes the IMDb plot text.
+
 The collection prioritized [IMDb feature films sorted by vote count](https://www.imdb.com/search/title/?title_type=feature&sort=num_votes,desc) with complete plot fields. Plot descriptions come from individual IMDb title pages. Reuse or redistribution of those texts is subject to the applicable IMDb terms and permissions. [IMDb data-use guidance](https://help.imdb.com/article/imdb/general-information/can-i-use-imdb-data-in-my-software/G5JTRESSHJBBHTGX).
 
 ---
